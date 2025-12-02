@@ -1,0 +1,40 @@
+
+body {
+    text-align: center;
+    background-color: purple;
+    background-size: cover;
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 100px;
+}
+
+.text {
+    margin-top: 90px;
+    margin-bottom: 60px;
+    font-size: 1.5em;
+}
+
+button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 20em;
+    height: 5em;
+    border: none;
+    border-radius: 20px;
+    font-size: 1em;
+}
+
+#yesBtn {
+    background-color: chartreuse;
+}
+
+#noBtn {
+    background-color: red;
+}
+
+.startgamebtn{
+    margin: 50px 150px;
+    background-color: green;
+}

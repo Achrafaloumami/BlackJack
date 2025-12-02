@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>BlackJack GAME</h1>
+
+    <div id="firstPage" >
+        <p class="text">Hey There, Lest's start a GAME</p>
+        <button class="startgamebtn" onclick="startGame()">Start GAME</button>
+    </div>
+    
+
+    <div hidden id="GamePage">
+        <div class="text">
+            <p id="show-cards"></p>
+            <p id="message-result"></p>
+        </div>
+        
+        <div id="yesNo">
+            <button id="yesBtn" onclick="new_card()">YES</button>
+            <button id="noBtn" onclick="wait_untiltheEnd()">NO</button>
+        </div>
+        <button id="newgame" class="startgamebtn" onclick="startGame()">new GAME</button>
+
+
+
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
